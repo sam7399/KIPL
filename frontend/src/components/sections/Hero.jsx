@@ -41,6 +41,7 @@ export const Hero = () => {
 
             <motion.h1
               variants={fadeUp}
+              data-testid="hero-headline"
               className="mt-6 font-display font-bold text-4xl sm:text-6xl lg:text-[5.25rem] leading-[0.98] tracking-tight"
             >
               Engineering the
